@@ -1,0 +1,6 @@
+@WebAPI_DbFirst_SQLServer_HostAddress = http://localhost:5156
+
+GET {{WebAPI_DbFirst_SQLServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
